@@ -80,6 +80,18 @@ if (openButtons.length > 0) {
   });
 }
 
+document.querySelectorAll("[data-home-search]").forEach((form) => {
+  const homeInput = form.querySelector("[data-home-search-input]");
+  if (!homeInput) return;
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    if (!modal || !input) return;
+    input.value = homeInput.value.trim();
+    openModal();
+    input.dispatchEvent(new Event("input", { bubbles: true }));
+  });
+});
+
 if (closeButton) {
   closeButton.addEventListener("click", () => {
     closeModal();
