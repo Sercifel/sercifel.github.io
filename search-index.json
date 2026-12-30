@@ -42,18 +42,102 @@
     "path": "/exhibition/asia/timtos-2027/"
   },
   {
-    "title": "Why BLDC Motors Are Becoming a System-Level Advantage in Industrial Machinery",
-    "description": "Industrial machinery is becoming more automated, more compact, and more demanding in terms of energy efficiency, control accuracy, and uptime. As equipment m...",
+    "title": "Standard vs. Custom Coil Winding Machines: When Do You Need a Bespoke Turnkey Solution?",
+    "description": "Selecting a coil winding machine involves more than comparing winding speed, spindle count, and equipment price. Manufacturers must also consider whether the...",
     "category": "Categories",
-    "subcategory": "Material Handling Equipment",
-    "path": "/categories/material-handling-equipment/bldc-motors-are-becoming-a-system-level-advantage/"
+    "subcategory": "General Industrial Equipment",
+    "path": "/categories/general-industrial-equipment/standard-vs-custom-coil-winding-machines-when-do-you-need-a-bespoke-turnk-e57378/"
   },
   {
-    "title": "Rubber Calendering Machine Market Trends 2026-2030 - Growth Sectors & Regional Opportunities",
-    "description": "Demand for rubber calendering machines from 2026 to 2030 is shaped more by tighter thickness control than by raw capacity. Electric vehicle tires, wider use...",
+    "title": "Double-Column vs. Single-Column Surface Grinders: Choosing the Right Structure for Heavy-Duty Grinding",
+    "description": "Selecting a surface grinder for heavy duty machining involves more than finding a machine with a sufficiently large worktable. As workpiece dimensions and we...",
+    "category": "Categories",
+    "subcategory": "Machine Tools",
+    "path": "/categories/machine-tools/double-column-vs-single-column-surface-grinders/"
+  },
+  {
+    "title": "High-Power Fiber Laser Cutting: Overcoming Challenges in Thick Metal Plate Processing",
+    "description": "Thick metal plates are widely used in shipbuilding, construction machinery, structural steel fabrication, and heavy equipment manufacturing. These applicatio...",
+    "category": "Categories",
+    "subcategory": "Machine Tools",
+    "path": "/categories/machine-tools/high-power-fiber-laser-cutting/"
+  },
+  {
+    "title": "Rigid Tapping Speed vs Spindle Speed: Why a 12,000 rpm Machine Taps at 3,000",
+    "description": "A CNC spindle has to stop and reverse at the bottom of every tapped hole, with the feed axis locked to it the whole way. That is why rigid tapping speed is r...",
+    "category": "Categories",
+    "subcategory": "Machine Tools",
+    "path": "/categories/machine-tools/rigid-tapping-speed-vs-spindle-speed/"
+  },
+  {
+    "title": "CNC Machine Warm-Up and AI Thermal Compensation: What Changes and What Stays",
+    "description": "AI thermal compensation can shorten or remove the part of a CNC warm up that exists for accuracy. It predicts how far heat has moved the tool and corrects th...",
+    "category": "Categories",
+    "subcategory": "Machine Tools",
+    "path": "/categories/machine-tools/cnc-machine-warm-up-ai-thermal-compensation/"
+  },
+  {
+    "title": "Common Shrink Wrap Problems: Dog Ears, Wrinkles and Ballooning",
+    "description": "The most common shrink wrap problems, including dog ears, wrinkles and ballooning, mostly come down to three things: how much spare film surrounds the produc...",
+    "category": "Categories",
+    "subcategory": "Packaging Machinery",
+    "path": "/categories/packaging-machinery/common-shrink-wrap-problems-dog-ears-wrinkles-and-ballooning/"
+  },
+  {
+    "title": "Capping vs. Induction Sealing: When Does a Liquid Packaging Line Need an Induction Sealer?",
+    "description": "A bottle can leave the capper with its closure applied to the specified torque and still leak in transit. It can also reach a customer with no clear evidence...",
+    "category": "Categories",
+    "subcategory": "Packaging Machinery",
+    "path": "/categories/packaging-machinery/capping-vs-induction-sealing-when-does-a-liquid-packaging-line-need-an-in-1c47d1/"
+  },
+  {
+    "title": "How Much Tonnage Does a Hydraulic Shop Press Need for Bearing and Bushing Work?",
+    "description": "For most common ball bearings with bores up to about 100 mm, a clean installation needs less than 5 tonnes of force. A 15 ton shop press therefore has enough...",
+    "category": "Categories",
+    "subcategory": "General Industrial Equipment",
+    "path": "/categories/general-industrial-equipment/hydraulic-shop-press-sizing-bearing-work/"
+  },
+  {
+    "title": "Bundle Cutting on a Band Saw: How to Set Tooth Pitch, Feed and Clamping",
+    "description": "To cut a bundle on a band saw, start with a coarser tooth pitch than you would use for one tube, reduce the feed, and clamp the pack from the sides and the t...",
+    "category": "Categories",
+    "subcategory": "Machine Tools",
+    "path": "/categories/machine-tools/band-saw-bundle-cutting-pitch-feed-clamping/"
+  },
+  {
+    "title": "PET Fabric Recycling Lines: What to Consider from Shredding to Pelletizing",
+    "description": "PET fabric waste can be mechanically recycled into plastic pellets when its composition and condition are suitable for the selected process. However, turning...",
     "category": "Categories",
     "subcategory": "Plastics Machinery",
-    "path": "/categories/plastics-machinery/rubber-calendering-market-trends-2026-2030/"
+    "path": "/categories/plastics-machinery/pet-fabric-recycling-lines-what-to-consider-from-shredding-to-pelletizing/"
+  },
+  {
+    "title": "Polyimide Curing Ovens: What Oxygen Level and Ramp Rate Does the Cure Need?",
+    "description": "For many semiconductor polyimides, a practical starting point is an oxygen level below 100 ppm, a ramp of 2 to 4°C per minute and a final cure near 350°C. Lo...",
+    "category": "Categories",
+    "subcategory": "Semiconductor & Electronics Equipment",
+    "path": "/categories/semiconductor-electronics-equipment/polyimide-curing-oven-oxygen-ramp-rate/"
+  },
+  {
+    "title": "Sustainable Rice Noodle Packaging: Materials, Sealing, and Machine Adaptability",
+    "description": "Subheadline: A practical guide to selecting lower impact packaging and testing whether your rice noodle packaging machine can run it reliably. For a rice noo...",
+    "category": "Categories",
+    "subcategory": "Food & Beverage Processing Machinery",
+    "path": "/categories/food-beverage-processing-machinery/sustainable-rice-noodle-packaging-machine/"
+  },
+  {
+    "title": "CNC Bed Mills for Large Workpieces: How Rigidity Improves Stability and Accuracy",
+    "description": "Subheadline: A practical buyer’s guide to the machine structure, accuracy checks, configuration choices, and ownership factors that matter when large parts m...",
+    "category": "Categories",
+    "subcategory": "Machine Tools",
+    "path": "/categories/machine-tools/cnc-bed-mill-stability-accuracy-large-workpiece-guide/"
+  },
+  {
+    "title": "Why Global Machinery Distributors Are Adding Super Drill EDMs: Market Demand, Margins, and Partner Support",
+    "description": "A practical guide to the applications, economics, supplier checks, and partner support behind a profitable CNC super drill EDM portfolio. Machinery distribut...",
+    "category": "Categories",
+    "subcategory": "Machine Tools",
+    "path": "/categories/machine-tools/cnc-super-drill-edm-distributor-portfolio-guide/"
   },
   {
     "title": "Sludge Cake Dryness: Where Mechanical Dewatering Stops and Thermal Drying Takes Over",
@@ -609,8 +693,8 @@
     "path": "/categories/semiconductor-electronics-equipment/why-chip-resistor-manufacturers-are-adopting-automated-dipping-systems/"
   },
   {
-    "title": "Europe’s EV Rebound: Why Automotive Plants Need More Reconfigurable Assembly and Test Equipment",
-    "description": "Europe’s electric vehicle market has regained momentum after several years of uneven growth. The International Energy Agency reports that European electric c...",
+    "title": "Reconfigurable EV Assembly and Test Equipment: How Automotive Plants Can Adapt to Changing Production Needs",
+    "description": "Automotive manufacturers must plan production equipment around more than one vehicle design or powertrain. Changes in battery dimensions, assembly requiremen...",
     "category": "Categories",
     "subcategory": "Industrial Automation Systems",
     "path": "/categories/industrial-automation-systems/europe-ev-rebound-and-reconfigurable-auto-equipment/"
@@ -658,8 +742,8 @@
     "path": "/categories/general-industrial-equipment/oil-mist-smoke-and-coolant-aerosols-difference/"
   },
   {
-    "title": "Oil Skimmer vs. Full Coolant Purification System: Which One Does Your Shop Actually Need?",
-    "description": "Coolant problems usually do not begin with a major breakdown. They appear gradually through floating tramp oil, faster sludge buildup, unpleasant odor, short...",
+    "title": "Oil Skimmer vs. Coolant Filtration System: Which Does Your CNC Shop Need?",
+    "description": "Floating oil, metal particles, sludge, and unpleasant odors can make machine coolant harder to maintain. When these problems appear, a shop may need to decid...",
     "category": "Categories",
     "subcategory": "General Industrial Equipment",
     "path": "/categories/general-industrial-equipment/oil-skimmer-vs-full-coolant-purification-system/"
@@ -708,14 +792,14 @@
   },
   {
     "title": "How the EU Packaging and Packaging Waste Regulation Is Reshaping Recycling Machinery Requirements",
-    "description": "The European Union’s Packaging and Packaging Waste Regulation, or PPWR, is changing the role of recycling equipment in packaging compliance. Regulation (EU)...",
+    "description": "The EU Packaging and Packaging Waste Regulation (PPWR) does not tell recyclers which machines to buy, but it changes what those machines have to achieve. Pac...",
     "category": "Categories",
     "subcategory": "Energy & Environmental Equipment",
     "path": "/categories/energy-environmental-equipment/eu-ppwr-is-reshaping-recycling-machinery-requirements/"
   },
   {
     "title": "Optical Sorters vs. AI Robotic Pickers for Mixed-Waste Recycling Facilities",
-    "description": "Mixed waste recycling facilities must recover valuable materials from streams that change with season, collection route, consumer behavior, and local packagi...",
+    "description": "Optical sorters are the better choice for separating large volumes of material, while AI robotic pickers are better at removing selected objects from a small...",
     "category": "Categories",
     "subcategory": "Energy & Environmental Equipment",
     "path": "/categories/energy-environmental-equipment/optical-sorters-vs-ai-robotic-pickers-for-mixed-waste-recycling-facilities/"
@@ -798,8 +882,8 @@
     "path": "/categories/machine-tools/box-way-vs-linear-way-cnc/"
   },
   {
-    "title": "Industrial Automation ROI: A Technical Buyer's Guide to Evaluating Automation Investment in Manufacturing",
-    "description": "Capital investment decisions in industrial automation are among the most consequential a manufacturing operation will make. A correctly implemented automatio...",
+    "title": "Industrial Automation ROI: How to Calculate Costs, Benefits and Payback",
+    "description": "Industrial automation ROI helps manufacturers evaluate whether the financial benefits of an automation project justify its costs over a defined period. A use...",
     "category": "Categories",
     "subcategory": "Industrial Automation Systems",
     "path": "/categories/industrial-automation-systems/industrial-automation-roi-guide/"
@@ -897,7 +981,7 @@
   },
   {
     "title": "AI-Enabled Green Machinery: The Next Global Advantage in Energy and Environmental Equipment",
-    "description": "Industrial equipment is entering a new phase. For decades, machinery buyers mainly evaluated performance through output, durability, cost and maintenance req...",
+    "description": "For decades, machinery buyers mainly evaluated performance through output, durability, cost and maintenance requirements. Today, those factors still matter,...",
     "category": "Categories",
     "subcategory": "Energy & Environmental Equipment",
     "path": "/categories/energy-environmental-equipment/ai-enabled-green-machinery/"
@@ -911,7 +995,7 @@
   },
   {
     "title": "The Future of Energy and Environmental Equipment: From Compliance Tools to Strategic Infrastructure",
-    "description": "Energy and environmental equipment has traditionally been viewed through a narrow lens: install what is required, pass inspections, file the reports, and avo...",
+    "description": "Energy and environmental equipment is becoming part of how a factory controls cost and risk, as well as how it meets the rules. An emissions monitor, a waste...",
     "category": "Categories",
     "subcategory": "Energy & Environmental Equipment",
     "path": "/categories/energy-environmental-equipment/the-future-of-energy-and-environmental-equipment/"
@@ -946,7 +1030,7 @@
   },
   {
     "title": "Electric vs. Manual Pallet Stackers: A Strategic Total Cost of Ownership Analysis",
-    "description": "Introduction: Beyond the Initial Price Tag In the dynamic world of material handling, procurement decisions often hinge on the immediate cost of equipment. H...",
+    "description": "A manual pallet stacker costs less to buy, while an electric one costs less to use once lifts add up. The deciding figure is how many pallets go up each day,...",
     "category": "Categories",
     "subcategory": "Material Handling Equipment",
     "path": "/categories/material-handling-equipment/electric-vs-manual-pallet-stackers/"
@@ -1064,8 +1148,8 @@
     "path": "/exhibition/asia/intermach-2026/"
   },
   {
-    "title": "Heavy-Duty Machining Equipment in 2026: Market Trends, Machine Selection, and What Buyers Should Know",
-    "description": "Introduction: Why Heavy Duty Machining Demand Is Accelerating The global machine tools market is undergoing a significant expansion cycle. The market is wort...",
+    "title": "Heavy-Duty Machining Equipment: Market Trends, Machine Selection, and What Buyers Should Know",
+    "description": "Heavy duty machining equipment is designed to produce large, heavy, or difficult to machine components while maintaining the required dimensional accuracy an...",
     "category": "Categories",
     "subcategory": "General Industrial Equipment",
     "path": "/categories/general-industrial-equipment/heavy-duty-machining-equipment-in-2026/"
@@ -1352,7 +1436,7 @@
   },
   {
     "title": "Fueling the AI Revolution - How PCB Process Machinery Adapts to the Global Surge in HDI Board Demand",
-    "description": "The rapid advancement of artificial intelligence (AI) technologies has catalyzed a significant transformation in the electronics industry, particularly in th...",
+    "description": "Growing demand for artificial intelligence infrastructure is changing how advanced printed circuit boards are manufactured. As selected AI server and acceler...",
     "category": "Categories",
     "subcategory": "Semiconductor & Electronics Equipment",
     "path": "/categories/semiconductor-electronics-equipment/pcb-process-machinery-hdi-board-demand/"
@@ -1450,7 +1534,7 @@
   },
   {
     "title": "3-Piece Can Manufacturing: Process, Equipment & 2026 AI Trends",
-    "description": "Three piece cans remain the global gold standard for food preservation due to their structural integrity and superior barrier properties. This guide explores...",
+    "description": "A three piece can is made by cutting a sheet into blanks, rolling and welding each blank into a tube, coating the weld, shaping the edges and seaming on an e...",
     "category": "Categories",
     "subcategory": "Food & Beverage Processing Machinery",
     "path": "/categories/food-beverage-processing-machinery/3-piece-can-manufacturing-process-equipment-2026-ai-trends/"
@@ -1681,7 +1765,7 @@
   },
   {
     "title": "Standalone Winding Machine vs. Turnkey Winding Line: Which Is Better?",
-    "description": "When planning new winding production capacity, one critical question often determines long term profitability: Should you invest in a standalone winding mach...",
+    "description": "A standalone winding machine is often a better fit for flexible, lower volume or independently managed coil production, while a turnkey winding line can be m...",
     "category": "Categories",
     "subcategory": "Industrial Automation Systems",
     "path": "/categories/industrial-automation-systems/standalone-winding-machine-vs-turnkey-winding-line/"
@@ -1827,8 +1911,8 @@
     "path": "/categories/general-industrial-equipment/2026-edm-selection-guide/"
   },
   {
-    "title": "2027 Investment Forward: Key Upgrade Trends & Budget Advice for Can-Making Equipment",
-    "description": "Is Your 2027 Production Capacity Already at Risk? Imagine it is January 2027. Your biggest competitor has just launched a new carbon neutral beverage line us...",
+    "title": "2027 Can-Making Equipment Investment: Key Upgrade Trends and Budget Planning",
+    "description": "As manufacturers prepare their 2027 investment budgets, operating costs, equipment maintenance requirements, and changing metal packaging specifications are...",
     "category": "Categories",
     "subcategory": "Food & Beverage Processing Machinery",
     "path": "/categories/food-beverage-processing-machinery/2027-investment-forward-key-upgrade-trends-budget-advice-for-can-making-e-c35d19/"
@@ -2108,7 +2192,7 @@
   },
   {
     "title": "The Impact of Electric Vehicles on Garage Equipment Trends in Southeast Asia",
-    "description": "The automotive market in Thailand and Vietnam is changing fast. With governments pushing for cleaner energy, Electric Vehicles (EVs) are becoming common on t...",
+    "description": "Most car lifts in Southeast Asian workshops can carry the weight of a popular electric car. What they may not do is reach its lifting points without touching...",
     "category": "Categories",
     "subcategory": "Material Handling Equipment",
     "path": "/categories/material-handling-equipment/evs-garage-equipment-trends-southeast-asia/"
@@ -2471,6 +2555,20 @@
     "path": "/categories/machine-tools/how-to-choose-right-4th-5th-axis-cnc-rotary-table/"
   },
   {
+    "title": "Why BLDC Motors Are Becoming a System-Level Advantage in Industrial Machinery",
+    "description": "Industrial machinery is becoming more automated, more compact, and more demanding in terms of energy efficiency, control accuracy, and uptime. As equipment m...",
+    "category": "Categories",
+    "subcategory": "Material Handling Equipment",
+    "path": "/categories/material-handling-equipment/bldc-motors-are-becoming-a-system-level-advantage/"
+  },
+  {
+    "title": "Rubber Calendering Machine Market Trends 2026-2030 - Growth Sectors & Regional Opportunities",
+    "description": "Demand for rubber calendering machines from 2026 to 2030 is shaped more by tighter thickness control than by raw capacity. Electric vehicle tires, wider use...",
+    "category": "Categories",
+    "subcategory": "Plastics Machinery",
+    "path": "/categories/plastics-machinery/rubber-calendering-market-trends-2026-2030/"
+  },
+  {
     "title": "Machining Center Selection",
     "description": "Match spindle orientation, guideways, and automation to your parts, setup requirements, cutting loads, and production mix.",
     "category": "Guides",
@@ -2486,7 +2584,7 @@
   },
   {
     "title": "Grinding Machine Selection",
-    "description": "Define surface or cylindrical grinding requirements, assess roll-grinder upgrades, and prepare questions about acceptance testing and long-term support.",
+    "description": "Define surface or cylindrical grinding requirements, compare machine configurations, and prepare questions about acceptance testing and long-term support.",
     "category": "Guides",
     "subcategory": "Machine Tools",
     "path": "/guides/machine-tools/grinding-machine-selection/"
